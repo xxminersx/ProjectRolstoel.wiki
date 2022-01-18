@@ -1,2 +1,3 @@
 Welcome to the ProjectRolstoel wiki!
-* [Tag](https://github.com/xxminersx/ProjectRolstoel/wiki/tags)
+* [Tags](https://github.com/xxminersx/ProjectRolstoel/wiki/tags)
+* [Regios](https://github.com/xxminersx/ProjectRolstoel/wiki/regios)
