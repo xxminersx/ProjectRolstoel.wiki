@@ -1,4 +1,3 @@
-# Tags
 
 ## Gebruik in code
 
