@@ -1,6 +1,9 @@
 ## Data verwerken
+
+
+
 **Code die word gebruikt om tags te updaten met de JSON data**
-**TagManager.java**
+
 
 ```java
 public void updateTags(JsonElement array){
